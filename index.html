@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Korean Air</title>
+  <!-- css초기화 서식 -->
+  <link rel="stylesheet" href="./css/reset.css" type="text/css">
+  <!-- 아이콘 - 폰트어썸 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- 스와이퍼 슬라이드 번들 -->
+  <link rel="stylesheet" href="./css/swiper-bundle.min.css" type="text/css">
+  <!-- 공통서식 - 글자모양, 크기, 색상, 레이아웃 -->
+  <link rel="stylesheet" href="./css/common.css" type="text/css">
+  <!-- 메인 서식 -->
+  <link rel="stylesheet" href="./css/main.css" type="text/css">
+  <!--  파비콘 이미지 삽입하기 -->
+<link rel="shortcut icon" type="image/x-icon" href="./img/favicon.ico" >
+
+</head>
+<body>
+  <!-- 상단 헤더 시작 -->
+  <header id="header">
+    <div class="h_con">
+      <!-- 상단 로고  -->
+      <h1>
+        <a href="index.html" title="메인페이지로 바로가기">
+          <img src="./1.Header/img/logo1.png" alt="대한항공 로고">
+        </a>
+      </h1>
+
+      <nav id="gnb">
+        <ul>
+          <li>
+            <a href="#con01" title="회사소개">About Us</a>
+          </li>
+          <li>
+            <a href="#con02" title="브랜드 소개">Brand Story</a>
+          </li>
+          <li>
+            <a href="#con03" title="지속가능경영">Sustainability&middot;ESG</a>
+          </li>
+          <li>
+            <a href="#con04" title="안전,신뢰">Safety</a>
+          </li>
+          <li>
+            <a href="#con05" title="뉴스룸">Newsroom</a>
+          </li>
+          <li>
+            <label for="lang" class="sr-only">언어 선택</label>
+            <select name="lang" id="lang">
+              <option value="Korean">Korean</option>
+              <option value="English">English</option>
+              <option value="Chinese">Chinese</option>
+              <option value="Japanese">Japanese</option>
+            </select>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 메인 영역 시작 -->
+  <main>
+
+    <!-- 메인 배너 영상 -->
+    <section class="main-banner">
+
+      <h2>메인배너영상</h2>
+        <input type="radio" id="video1" name="vid" checked>
+        <label for="video1" id="vid1" class="radio-btn">Korean Air</label>
+        <input type="radio" id="video2" name="vid">
+        <label for="video2" id="vid2" class="radio-btn">다시 처음의 마음으로</label>
+
+    <!-- 비디오 리스트 -->
+      <article id="vid11" class="video">
+        <video src="./2.about_us/video/vd1.mp4" autoplay muted loop controls></video>
+        <h3>다시 처음의 마음으로</h3>
+      </article>
+      <article id="vid22" class="video">
+        <video src="./2.about_us/video/vd2.mp4" autoplay muted loop controls></video>
+        <h3>Korean Air</h3>
+      </article>
+    </section>
+
+    <!--1. About Us 영역 -->
+    <article class="about_us" id="con01">
+      <h2>about us 컨텐츠</h2>
+        <span class="fade-in-down text1"><span>대한항공</span>의 이야기는 <span>56년 전 첫 비행</span>에서 시작했습니다.
+        </span>
+        <span class="fade-in-up text2">
+          그 동안 쌓아온 소중한 <span>믿음</span>은 앞으로 이어지는 <span>새로운 비행</span>에서도 계속됩니다.
+        </span>
+        <span class="fade-in-up text3"><span>안전</span>을 바탕으로 <span>고객</span>과 함께 더 큰 하늘로 나아갑니다.</span>
+        <span class="fade-in-down text4">“ Excellence in Flight”</span>
+
+    </article>
+
+    <!-- 2-1. brand story 슬라이드 영역-->
+    <article class="brand_visual" id="con02">
+      <h2>브랜드 스토리 슬라이드</h2>
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="./3.brand_story/img/slide1.png" alt="여객운송">
+            <span class="brand_txt01">
+              여객 운송
+            </span>
+            <span class="brand_txt02">
+              국내외 100개 이상의 도시를 연결하는 승객 항공 서비스
+            </span>
+            <span class="brand_txt03">
+              항공권 발권, 체크인, 수하물 위탁 등 공항 현장의 다양한 고객 경험을 지원하며,<br>
+              국제선 기내 와이파이, 프레스티지 평면 침대형 좌석, 다양한 기내식 이용 등 차별화된 프리미엄 서비스를 제공합니다
+            </span>
+            <!-- <a href="#" class="more_btn">
+              <span class="learn_btn">Learn_btn</span>
+            </a> -->
+          </div>
+          <div class="swiper-slide">
+            <img src="./3.brand_story/img/slide2.png" alt="화물운송">
+            <span class="brand_txt01">
+              화물 운송
+            </span>
+            <span class="brand_txt02">
+              국제&middot;국내 화물 항공 운송, 전용 화물기 및 터미널 운영
+            </span>
+            <span class="brand_txt03">
+              신형 화물기(B747-8F, B777F) 운용, iCargo 시스템 도입, <br> 특수&middot;맞춤&middot;긴급 화물 서비스 등 글로벌 유통과 물류 솔루션을 제공합니다.
+            </span>
+          </div>
+          <div class="swiper-slide">
+            <img src="./3.brand_story/img/slide3.png" alt="항공우주사업">
+            <span class="brand_txt01">
+              항공우주사업
+            </span>
+            <span class="brand_txt02">
+              군용기&middot;민항기 정비(MRO), 부품 제조, 무인기·위성체 개발 생산
+            </span>
+            <span class="brand_txt03">
+              국내외 군/민간 항공기구 정비와 첨단 항공우주 산업에 참여하며, 지속적인 연구개발을 통해 기술 혁신을 선도합니다.
+            </span>
+          </div>
+          <div class="swiper-slide">
+            <img src="./3.brand_story/img/slide4.png" alt="호텔 휴향업">
+            <span class="brand_txt01">
+              호텔&middot;휴향업
+            </span>
+            <span class="brand_txt02">
+              제주, 인천, LA 등 주요 도시에서 호텔과 리조트 운영.
+            </span>
+            <span class="brand_txt03">
+              숙박, 식음료, 레저 서비스까지 아우르는 종합적인 여행 서비스를 제공하여 편안한 휴식과 고품격 경험을 선사합니다.
+            </span>
+          </div>
+          <div class="swiper-slide">
+            <img src="./3.brand_story/img/slide5.png" alt="기내식">
+            <span class="brand_txt01">
+              기내식&middot;면세 외 부대사업
+            </span>
+            <span class="brand_txt02">
+              기내식 공급, 면세품 판매, 렌터카·리무진 등 부가 서비스 영역
+            </span>
+            <span class="brand_txt03">
+              면세품 온라인 구매, 여행자 보험 ‘원스톱’ 시스템, 렌터카·리무진, 전자 도큐먼트, 자동화 라운지 등 <br>새로운 여행 편의 서비스로 고객 만족도를 극대화합니다.
+            </span>
+          </div>
+
+          <!-- 좌, 우 버튼 -->
+        </div>
+        <div class="swiper-pagination">
+          <span class="swiper-pagination-bullet"></span>
+          <span class="swiper-pagination-bullet"></span>
+          <span class="swiper-pagination-bullet"></span>
+          <span class="swiper-pagination-bullet"></span>
+          <span class="swiper-pagination-bullet"></span>
+        </div>
+      </div>
+
+      <!-- 컨트롤 버튼 -->
+
+    </article>
+
+    <!-- 2-2. brand card 영역 -->
+    <section class="brand_bg">
+      <h2 class="fade-in-up">OUR GLOBAL FOOT PRINT</h2>
+      <article class="fade-in-up card_wrap">
+        <h3>브랜드카드</h3>
+        <div class=" brand_card">
+        <img src="./3.brand_story/img/card1.png" alt="취항 도시 수">
+        <span class="card_txt1">
+          취항 도시 수
+        </span>
+        <span class="card_txt2">
+          “120개 도시”
+        </span>
+      </div>
+      <div class=" brand_card">
+      
+        <img src="./3.brand_story/img/card2.png" alt="연간 여객 수">
+        <span class="card_txt1">
+          연간 여객 수
+        </span>
+        <span class="card_txt2">
+          “2700만명”
+        </span>
+      </div>
+      <div class=" brand_card">
+      
+        <img src="./3.brand_story/img/card3.png" alt="항공기 보유 대수">
+        <span class="card_txt1">
+          항공기 보유 대수
+        </span>
+        <span class="card_txt2">
+          “160대”
+        </span>
+      </div>
+      <div class=" brand_card">
+      
+        <img src="./3.brand_story/img/card4.png" alt="글로벌 제휴">
+        <span class="card_txt1">
+          글로벌 제휴
+        </span>
+        <span class="card_txt2">
+          “SkyTeam 1위”
+        </span>
+      </div>
+    </article>
+    </section>
+
+    <!-- 3. Sustainability · ESG  지속가능경영 영역-->
+<section class="esg" id="con03">
+  <h2>esg영역</h2>
+
+  <article class="e fade-in-right">
+    <img src="./4.sustainabiliyty/img/environment.png" alt="환경">
+    <div>
+      <span class="esg_txt01">Environment</span>
+      <span class="esg_txt02">“지속 가능한 항공유(SAF) 사용 <br> <br>CO₂ 배출 저감을 위한 지속적인 노력”</span>
+    </div>
+  </article>
+  <article class="s fade-in-left">
+    <img src="./4.sustainabiliyty/img/social.png" alt="사회">
+    <div>
+      <span class="esg_txt03">Social</span>
+      <span class="esg_txt04">“미래 세대를 위한 장학사업<br><br>의료 지원 및 글로벌 인도주의 활동”</span>
+    </div>
+  </article>
+  <article class="g fade-in-right">
+    <img src="./4.sustainabiliyty/img/governance.png" alt="">
+    <div>
+      <span class="esg_txt05">Governance</span>
+      <span class="esg_txt06">“윤리경영 원칙<br><br> 투명한 지배구조와 책임”</span>
+    </div>
+  </article>
+</section>
+
+    <!-- 4. 안전 신뢰 영역 -->
+    <section class="safety" id="con04">
+      <h2>안전 신뢰영역</h2>
+      <article class="saf_con1 fade-in-down">
+        <h3>안전 신뢰1</h3>
+        <img src="./5.saftey/img/bg1.png" alt="대한항공 로고 배경">
+        <span class="saf_txt1">안전은 선택이 아닌 약속입니다</span>
+        <span class="saf_txt2">모든 의사결정의 기준을 ‘안전·신뢰’
+          <br><br>표준 절차와 데이터에 기반해 운항합니다.
+        </span>
+      </article>
+      <article class="saf_con2 fade-in-up">
+        <h3>안전 신뢰2</h3>
+        <div class="saf_card1">
+          <i class="fa-solid fa-plane-arrival"></i>
+          <span class="saf_card_txt1">
+            98%
+          </span>
+          <span class="saf_card_txt2">
+            정시 도착률
+          </span>
+        </div>
+        <div class="saf_card2">
+          <i class="fa-solid fa-plane"></i>
+          <span class="saf_card_txt1">
+            99%
+          </span>
+          <span class="saf_card_txt2">
+            운항 완수율
+          </span>
+        </div>
+        <div class="saf_card3">
+          <i class="fa-solid fa-screwdriver-wrench"></i>
+          <span class="saf_card_txt1">
+            999개
+          </span>
+          <span class="saf_card_txt2">
+            비행전 점검목록
+          </span>
+        </div>
+        <div class="saf_card4">
+          <i class="fa-solid fa-address-card"></i>
+          <span class="saf_card_txt1">
+            IOSA
+          </span>
+          <span class="saf_card_txt2">
+            ISO 45001
+          </span>
+        </div>
+
+      </article>
+      <article class="saf_con3 fade-in-left">
+        <h3>안전 신뢰3</h3>
+        <span class="saf_con_txt">
+          고객의 안전을 지키는 절차
+        </span>
+        <ul class="saf_list">
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Plan</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-angle-right"></i>
+          </li>
+          <li>
+            <i class="fa-solid fa-book"></i>
+            <span>Train</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-angle-right"></i>
+          </li>
+          <li>
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <span>Inspect</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-angle-right"></i>
+          </li>
+          <li>
+            <i class="fa-solid fa-plane-up"></i>
+            <span>Operate SOP</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-angle-right"></i>
+          </li>
+          <li>
+            <i class="fa-solid fa-desktop"></i>
+            <span>Monitor FOQA</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-angle-right"></i>
+          </li>
+          <li>
+            <i class="fa-solid fa-chart-line"></i>
+            <span>Improve</span>
+          </li>
+        </ul>
+      </article>
+      <article class="saf_con4 fade-in-right">
+        <h3>안전 신뢰4</h3>
+        <span>운항&middot;안전 관련 최신 공지 보기</span>
+        <a href="#" title="안전 제보하기" class="a01">안전 제보하기</a>
+        <a href="#" title="위험물 반입 규정" class="a02">위험물 반입 규정</a>
+        <img src="./5.saftey/img/bg2.png" alt="대한항공 로고 배경">
+      </article>
+    </section>
+
+    <!-- 5. 뉴스룸 영역 -->
+    <article class="newsroom" id="con05">
+      <h2>뉴스룸</h2>
+      <span>Korean Air News Hub</span>
+      <div class="news_con">
+        <a href="#" title="뉴스1" class="news1">
+          <img src="./6.newsroom/img/n1.png" alt="뉴스1" >
+          <span class="news_txt1">대한항공, 보잉과’예지정비 협력 강화’<br> <br>전략적 파트너쉽</span>
+          <span class="news_txt2">2025.09.27</span>
+        </a>
+        <a href="#" title="뉴스2" class="news2">
+          <img src="./6.newsroom/img/n2.png" alt="뉴스2" >
+          <span class="news_txt3">
+            대한항공, 지역사회 위한<br><br>희망의 날개 ‘활짝’
+          </span>
+          <span class="news_txt4">
+            2025.09.16
+          </span>
+        </a>
+        <a href="#" title="뉴스3" class="news3">
+          <img src="./6.newsroom/img/n3.png" alt="뉴스3" >
+          <span class="news_txt3">
+            대한항공, 모바일 앱 메뉴<br><br>’인천공항 미리보기’ 신설
+          </span>
+          <span class="news_txt4">
+            2025.09.12
+          </span>
+        </a>
+        <a href="#" title="뉴스4" class="news4">
+          <img src="./6.newsroom/img/n4.png" alt="뉴스4" >
+          <span class="news_txt5">
+            [트렌드 내비게이터] 세계의 폭포
+          </span>
+          <span class="news_txt6">
+            2025.09.01
+          </span>
+        </a>
+      </div>
+    </article>
+    </main>
+
+  <!-- 푸터 영역 시작 -->
+  <footer>
+    <div class="f_con">
+      <div class="con_text">
+        <h2>
+          <a href="index.html" title="메인페이지 바로가기">
+            <img src="./7.footer/img/logo1.png" alt="대한항공로고">
+          </a>
+
+        </h2>
+        <address>
+          (주) 대한항공대표 : 우기홍 외 1명 &#xFF5C; 주소 : 서울특별시 강서구 하늘길 260 &#xFF5C; 전화 : 1588-2001 / 02-2656-2001 <br> <br>사업자등록번호 :110-81-14794 &#xFF5C; 통신판매업신고 : 강서 제 16-3010 &#xFF5C; 개인정보보호책임자 : 대한항공 정보보안실장 
+          <br><br><br>© 1997-2025 KOREAN AIR
+        </address>
+      </div>
+
+      <div class="con_sns">
+        <a href="https://www.facebook.com/?locale=ko_KR" title="페이스북 바로가기">
+          <img src="./7.footer/img/facebook.png" alt="페이스북 바로가기">
+        </a>
+        <a href="https://www.instagram.com/" title="인스타그램 바로가기">
+          <img src="./7.footer/img/instagram.png" alt="인스타그램 바로가기">
+        </a>
+        <a href="https://www.youtube.com/?app=desktop&hl=ko&gl=KR" title="유튜브 바로가기">
+          <img src="./7.footer/img/youtube.png" alt="유튜브 바로가기">
+        </a>
+        <a href="https://www.apple.com/kr/app-store/" title="앱스토어 바로가기">
+          <img src="./7.footer/img/app.png" alt="앱스토어 바로가기">
+        </a>
+        <a href="https://play.google.com/store/games?hl=ko" title="플레이스토어 바로가기">
+          <img src="./7.footer/img/play.png" alt="플레이 스토어 바로가기">
+        </a>
+      </div>
+      
+      <div class="con_badge">
+        <img src="./7.footer/img/badge_1.png" alt="">
+        <img src="./7.footer/img/badge_2.png" alt="">
+        <img src="./7.footer/img/badge_3.png" alt="">
+        <img src="./7.footer/img/badge_4.png" alt="">
+        <img src="./7.footer/img/badge_5.png" alt="">
+      </div>
+    </div>
+  </footer>
+
+  <!-- 스와이퍼 슬라이드 -->
+  <script src="./script/swiper-bundle.min.js"></script>
+
+  <script>
+    // 헤더 네비게이션에 마우스 오버시 배경색 적용
+    const gnb = document.getElementById('gnb'); //네비게이션 id 가져와 변수 선언
+    const header = document.getElementById('header');//헤더 id 가져와 변수 선언
+    const scroll = header.offsetTop;
+
+    //gnb에 마우스 오버시 배경색 적용
+    gnb.addEventListener('mouseenter',function(){//네비 id인 gnb에 이벤트 걸어서 '마우스 오버' 함수 식
+      //헤더 변수에 서식을 적용
+      header.classList.add('header_bg'); 
+      // 헤더에 미리 만들어둔 배경 클래스 서식을 적용
+    });
+
+    // gnb 마우스 아웃시 배경색 적용
+    gnb.addEventListener('mouseleave',function(){
+      header.classList.remove('header_bg');
+      // 적용 add, 제거 remove
+    });
+
+    // 화면 스크롤시 배경서식 적용/제거하기
+    let docElem = document.documentElement,
+      offset,
+      scrollPos,
+      docHeight;
+
+      docHeight = Math.max(docElem.offsetHeight, docElem.scrollHeight);
+
+      if(docHeight!=0){
+        offset=docHeight/12;
+      }
+
+    // 화면 스크롤시 세로 스크롤값을 출력해보기
+    window.addEventListener('scroll',function(){
+      scrollPos = docElem.scrollTop;
+      console.log(scrollPos);
+
+      if(scrollPos>=900){//818은 화면 스크롤시 세로 스크롤값으로 출력한 세로 스크롤 값. 
+        header.classList.add('header_bg');
+
+        header.addEventListener('mouseleave',function(){
+          header.classList.add('header_bg');
+        });
+      }else{//스크롤 높이가 그 밖에 높이가 되면 아래 서식을 적용(높이가 10이하)
+        header.addEventListener('mouseleave',function(){
+          header.classList.remove('header_bg');
+        });
+        header.classList.remove('header_bg');//스크롤 높이가 10이상인 경우에서 헤더 배경색을 제거
+
+      }
+    });
+
+      // 모든 fade-in 요소를 선택
+    const fadeEls = document.querySelectorAll('.fade-in');
+
+    const observer = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        obs.unobserve(entry.target); // 한 번만 동작
+        }
+      });
+    }, 
+    { threshold: 0.1 }); // 요소 10% 이상 보이면 발동
+    fadeEls.forEach(el => observer.observe(el));
+
+    
+  const fadeEls2 = document.querySelectorAll('.fade-in-left, .fade-in-right, .fade-in-up, .fade-in-down');
+  const observer2 = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+      entry.target.classList.add('in-view');
+      obs.unobserve(entry.target); // 한 번만 애니메이션 실행
+    }
+    });
+  }, {threshold: 0.5});
+fadeEls2.forEach(el => observer2.observe(el));
+
+
+    // 슬라이드 스와이퍼
+    var swiper = new Swiper('.mySwiper', {
+      cssMode:true,
+      loop:true,
+      autoplay:{
+        delay:3000,
+        disableOnInteraction:false,
+      },
+      navigation:{
+        nextEl:".swiper-button-next",
+        prevEl:".swiper-button-prev",
+      },
+      pagination:{
+        el:".swiper-pagination",
+        clickable:'true',
+      },
+    });
+  </script>
+</body>
+</html>
